@@ -166,6 +166,6 @@ Adjust how severe each issue is categorized:
 
 ## Getting Help
 
-- 🐛 Report issues on [GitHub Issues](/)
-- 💬 Ask questions in [Discussions](/)
+- 🐛 Report issues on [GitHub Issues](https://github.com/Glowlinestd/ContentInspectorPro/issues)
+- 💬 Ask questions in [Discussions](https://forums.unrealengine.com/t/glowline-studio-content-inspector-pro/2697791)
 - 🎮 See plugin in action: [Video Demo](/)

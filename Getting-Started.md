@@ -1,3 +1,4 @@
+![Thumbnail](https://github.com/user-attachments/assets/5bf863c7-ed51-4722-b4c3-7fff0ca4711f)
 Welcome! This guide will walk you through the basics of installing and using Content Inspector Pro.
 
 ---
@@ -6,10 +7,10 @@ Welcome! This guide will walk you through the basics of installing and using Con
 
 ### From Unreal Engine Marketplace
 
-1. Visit the [Unreal Engine Marketplace](https://www.unrealengine.com/marketplace)
+1. Visit the [Unreal Engine Marketplace](https://www.fab.com/listings/6f0bf8a8-9b98-4696-a1de-a3f033e67703)
 2. Search for **Content Inspector Pro**
 3. Click **Install to Engine**
-4. Select your Unreal Engine version (5.3+)
+4. Select your Unreal Engine version
 5. Once installation completes, restart your Unreal Editor
 
 > The plugin will automatically appear in your editor after restart.

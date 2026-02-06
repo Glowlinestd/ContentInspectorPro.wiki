@@ -7,8 +7,6 @@ Welcome! This guide will walk you through the basics of installing and using Con
 
 ## Installation
 
-### From Unreal Engine Marketplace
-
 1. Visit the [Unreal Engine Marketplace](https://www.fab.com/listings/6f0bf8a8-9b98-4696-a1de-a3f033e67703)
 2. Search for **Content Inspector Pro**
 3. Click **Install to Engine**
@@ -19,9 +17,7 @@ Welcome! This guide will walk you through the basics of installing and using Con
 
 ---
 
-## First Steps
-
-### Enable the Plugin
+## Enable the Plugin
 
 1. Open your Unreal Engine project
 2. Go to **Edit > Plugins**
@@ -30,20 +26,6 @@ Welcome! This guide will walk you through the basics of installing and using Con
 5. The editor may ask you to restart—click **Yes**
 
 ![Image](https://github.com/user-attachments/assets/6723a7d2-2ae7-462e-ba92-e8729df408b5)
-
-
-### Open the Panel
-
-After enabling, open the plugin panel by:
-
-**Option A: Menu**
-- Go to **Window > Content Inspector Pro**
-
-**Option B: Content Browser**
-- Right-click any folder
-- Select **"Scan with Content Inspector Pro"**
-
-[Image: Screenshot of Window menu highlighting Content Inspector Pro]
 
 ---
 
@@ -56,7 +38,7 @@ After enabling, open the plugin panel by:
 3. Select **"Scan with Content Inspector Pro"**
 4. Wait for the scan to complete
 
-[Image: Screenshot of right-click context menu with scan option]
+![Image](https://github.com/user-attachments/assets/3969d137-5054-4dca-8243-3084ea075b0d)
 
 ### Via the Panel
 
@@ -65,59 +47,28 @@ After enabling, open the plugin panel by:
 3. Choose your target folder (e.g., `/Content`)
 4. Click **"Start Scan"**
 
-[Image: Screenshot of Content Inspector Pro panel with folder selection]
+![Image](https://github.com/user-attachments/assets/ee937d39-3478-4c2e-8ffa-96606dc813e1)
 
 ---
 
 ## Understanding Results
 
-Once a scan completes, you'll see results organized by severity:
+Once a scan completes, you'll see results organized by severity in a table organized into columns:
 
-### Severity Levels
+* **Checkbox**: selects which asset(s) you want to fix.
+* **Severity**: the issue severity level.
+* **Rule**: the rule that triggered the issue.
+* **Asset**: the affected asset.
+* **Message**: what was detected.
+* **Fix**: how it can be resolved (suggested or automatic fix).
+* **View**: action/button to show the asset in the **Content Browser**.
 
-- **🔵 Info** — Informational findings, no action required
-- **🟡 Warning** — Non-critical issues that should be reviewed
-- **🔴 Error** — Critical issues affecting quality or performance
+Usage notes:
 
-[Image: Screenshot of results panel showing different severity levels]
+* Hovering any cell shows the **full text** if it doesn’t fit.
+* Double-clicking any row also navigates to the corresponding asset in the **Content Browser**.
 
-### Issue Details
-
-Click on any issue to see:
-- **Issue Name** — What was detected
-- **Location** — Which asset or folder
-- **Description** — Why it's a problem
-- **Recommendation** — How to fix it
-
-[Image: Screenshot of expanded issue detail view]
-
----
-
-## Auto-Fix System
-
-### Preview Before Fixing
-
-Content Inspector Pro lets you review changes before applying them:
-
-1. After scanning, review the detected issues
-2. Select the issues you want to fix
-3. Click **"Preview Fixes"**
-4. Review the changes in the preview panel
-
-[Image: Screenshot of preview panel showing proposed changes]
-
-### Apply Fixes
-
-Once satisfied with the preview:
-
-1. Click **"Apply Fixes"**
-2. The system will apply all selected fixes
-3. You'll see a confirmation message
-4. Your assets are now updated
-
-> **Tip:** Use granular selection to fix only the issues you want. You don't have to fix everything at once!
-
-[Image: Screenshot of Apply Fixes confirmation]
+![Iamge](https://github.com/user-attachments/assets/b477d023-0883-43a8-8225-3d8a880d5e68)
 
 ---
 
@@ -133,7 +84,7 @@ Validates asset naming conventions based on prefix rules. Perfect for enforcing 
 ### 2. Texture Compression
 Audits texture compression settings to ensure optimal performance and quality.
 
-**Example:** Detects uncompressed textures or incorrect compression formats
+**Example:** Detects incorrect compression formats
 
 ### 3. Texture Max Size
 Checks if textures exceed your project's maximum size limits.
@@ -166,26 +117,27 @@ Finds empty folders in your project structure.
 
 ### Generate a Report
 
-1. After running a scan, click **"Export Report"**
-2. Choose your format:
-   - **CSV** — Excel-compatible spreadsheet
-   - **JSON** — For automated processing
-   - **HTML** — Interactive, shareable report
-3. Select save location
-4. Report is generated and saved
+1. After running a scan, click **"Export Report"**.
+2. The report is generated and saved in **these formats**:
+   * **CSV** — Excel-compatible spreadsheet
+   * **JSON** — For automated processing
+   * **HTML** — Interactive, shareable report
+3. The save location appears in the text **below**.
 
-[Image: Screenshot of export options dialog]
+![Image](https://github.com/user-attachments/assets/ba51fc20-1f13-4415-86a2-f996acf2e5c7)
+![Image](https://github.com/user-attachments/assets/c2490fbb-0a5e-4934-8d83-a306c6bf26a8)
+
+
 
 ### HTML Reports
 
 HTML reports are perfect for sharing with your team:
 
 - Open in any web browser
-- Interactive filtering and sorting
 - No special software required
 - Professional presentation
 
-[Image: Screenshot of HTML report opened in browser]
+![Image](https://github.com/user-attachments/assets/793ce4e2-44a9-4b4e-86e1-302d06b4e093)
 
 ---
 
@@ -198,7 +150,7 @@ HTML reports are perfect for sharing with your team:
 3. Toggle rules on/off based on your needs
 4. Adjust rule parameters as needed
 
-[Image: Screenshot of rules configuration panel]
+<img width="839" height="752" alt="image" src="https://github.com/user-attachments/assets/80741731-0d15-4637-8e60-df92686ba3f9" />
 
 ### Customize Severity
 
@@ -208,7 +160,7 @@ Adjust how severe each issue is categorized:
 - Customize based on your pipeline needs
 - Changes apply immediately to future scans
 
-[Image: Screenshot of severity configuration for rules]
+<img width="824" height="291" alt="image" src="https://github.com/user-attachments/assets/4f2d2383-bde0-44b8-89c5-d4f5a1c03f02" />
 
 ---
 

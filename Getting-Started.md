@@ -1,4 +1,6 @@
 ![Thumbnail](https://github.com/user-attachments/assets/5bf863c7-ed51-4722-b4c3-7fff0ca4711f)
+
+
 Welcome! This guide will walk you through the basics of installing and using Content Inspector Pro.
 
 ---
@@ -27,7 +29,8 @@ Welcome! This guide will walk you through the basics of installing and using Con
 4. Make sure it's **enabled** (blue checkmark)
 5. The editor may ask you to restart—click **Yes**
 
-[Image: Screenshot of Plugins window with Content Inspector Pro enabled]
+![Image](https://github.com/user-attachments/assets/6723a7d2-2ae7-462e-ba92-e8729df408b5)
+
 
 ### Open the Panel
 

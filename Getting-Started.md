@@ -168,4 +168,4 @@ Adjust how severe each issue is categorized:
 
 - 🐛 Report issues on [GitHub Issues](https://github.com/Glowlinestd/ContentInspectorPro/issues)
 - 💬 Ask questions in [Discussions](https://forums.unrealengine.com/t/glowline-studio-content-inspector-pro/2697791)
-- 🎮 See plugin in action: [Video Demo](/)
+- 📺 See plugin in action: [Video Demo](/)

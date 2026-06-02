@@ -1,6 +1,6 @@
-![Thumbnail](https://github.com/user-attachments/assets/ee6b398e-d357-49ff-b122-044bc205b9af)
+![Thumbnail](https://github.com/user-attachments/assets/085c6948-c1fe-46f6-97b7-ee6229fed22f)
 
-# Content Inspector Pro
+# Asset Auditor Pro
 
 Professional content auditing & quality control plugin for Unreal Engine.
 

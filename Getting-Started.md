@@ -1,4 +1,4 @@
-![Thumbnail](https://github.com/user-attachments/assets/5bf863c7-ed51-4722-b4c3-7fff0ca4711f)
+![Thumbnail](https://github.com/user-attachments/assets/085c6948-c1fe-46f6-97b7-ee6229fed22f)
 
 Welcome! This guide will walk you through the basics of installing and using Asset Auditor Pro.
 
@@ -24,7 +24,7 @@ Welcome! This guide will walk you through the basics of installing and using Ass
 4. Make sure it's **enabled** (blue checkmark)
 5. The editor may ask you to restart—click **Yes**
 
-![Image](https://github.com/user-attachments/assets/6723a7d2-2ae7-462e-ba92-e8729df408b5)
+![Image](https://github.com/user-attachments/assets/41e28d8e-01a5-469e-af3e-a6c44134d3f7)
 
 ---
 
@@ -37,7 +37,7 @@ Welcome! This guide will walk you through the basics of installing and using Ass
 3. Select **"Scan with Asset Auditor Pro"**
 4. Wait for the scan to complete
 
-![Image](https://github.com/user-attachments/assets/3969d137-5054-4dca-8243-3084ea075b0d)
+![Image](https://github.com/user-attachments/assets/3011d382-a83a-4473-9a12-d8d0c6e04b1d)
 
 ### Via the Panel
 
